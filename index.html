@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Beranda Utama - TerraNova.Tech</title>
+  <title>Beranda Utama - InovaTech.ID</title>
   
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -12,17 +12,19 @@
       theme: {
         extend: {
           fontFamily: {
-            tech: ['Syne', 'sans-serif'],
-            spec: ['Space Grotesk', 'sans-serif'],
-            inter: ['Inter', 'sans-serif'],
-            code: ['JetBrains Mono', 'monospace']
+            poppins: ['Poppins', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+            display: ['Outfit', 'sans-serif']
           },
           colors: {
             brand: {
-              50: '#ecfdf5',
-              500: '#10b981',
-              600: '#059669',
-              900: '#064e3b'
+              50: '#eff6ff',
+              100: '#dbeafe',
+              500: '#3b82f6',
+              600: '#2563eb',
+              700: '#1d4ed8',
+              800: '#1e40af',
+              900: '#1e3a8a'
             }
           }
         }
@@ -30,58 +32,72 @@
     }
   </script>
 
-  <!-- Google Fonts: Syne, Space Grotesk, Inter, JetBrains Mono -->
+  <!-- Google Fonts: Poppins, Plus Jakarta Sans, Outfit -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,600&display=swap" rel="stylesheet">
 
   <!-- FontAwesome 6 Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <style>
+    .dropcap::first-letter {
+      float: left;
+      font-size: 3.5rem;
+      line-height: 0.85;
+      padding-top: 4px;
+      padding-right: 12px;
+      padding-bottom: 2px;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 800;
+      color: #2563eb;
+    }
+  </style>
 </head>
-<body class="min-h-screen flex flex-col bg-[#0b1120] text-slate-100 selection:bg-emerald-500 selection:text-black pb-16 md:pb-0">
+<body class="bg-[#f8fafc] text-slate-800 font-sans antialiased min-h-screen flex flex-col pb-16 md:pb-0">
 
   <!-- Main Header & Navigation Bar -->
-  <header class="sticky top-0 z-50 bg-[#0b1120]/95 backdrop-blur-md border-b border-slate-800/90 transition-all duration-200">
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200/80 shadow-sm transition-all duration-200">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-16 sm:h-20">
         
         <!-- Logo Branding -->
-        <a href="index.html" class="flex items-center gap-2.5 sm:gap-3.5 group shrink-0">
-          <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-tr from-emerald-600 via-teal-600 to-cyan-500 flex items-center justify-center text-white shadow-lg shadow-emerald-500/20 group-hover:scale-105 transition-transform">
-            <i class="fa-solid fa-earth-asia text-xl sm:text-2xl text-slate-950"></i>
+        <a href="index.html" class="flex items-center gap-3 group shrink-0">
+          <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-gradient-to-tr from-blue-600 via-indigo-600 to-sky-500 flex items-center justify-center text-white shadow-lg shadow-blue-500/25 group-hover:scale-105 transition-transform duration-200">
+            <i class="fa-solid fa-atom text-xl"></i>
           </div>
           <div>
-            <div class="flex items-center gap-1.5 sm:gap-2">
-              <span class="font-tech text-xl sm:text-2xl font-black tracking-tight text-white group-hover:text-emerald-400 transition-colors">
-                TerraNova<span class="text-emerald-400">.</span>Tech
+            <div class="flex items-center gap-1.5">
+              <span class="font-poppins text-xl sm:text-2xl font-bold tracking-tight text-slate-900 group-hover:text-blue-600 transition-colors">
+                InovaTech<span class="text-blue-600">.ID</span>
               </span>
-              <span class="bg-emerald-500/10 text-emerald-400 border border-emerald-500/30 text-[9px] font-mono px-1.5 py-0.5 rounded font-bold">v4.2</span>
+              <span class="bg-blue-100 text-blue-700 text-[10px] font-bold px-2 py-0.5 rounded-full font-display">2026</span>
             </div>
-            <p class="font-spec text-[9px] sm:text-[10px] tracking-widest text-slate-400 uppercase font-semibold">
-              Jurnal Sains Energi Bersih &amp; AI
+            <p class="font-display text-[10px] sm:text-xs text-slate-500 font-semibold tracking-wider uppercase">
+              Warta Sains &amp; Inovasi Digital
             </p>
           </div>
         </a>
 
-        <!-- Desktop Navigation -->
-        <nav class="hidden lg:flex items-center gap-1 bg-slate-900/90 p-1.5 rounded-2xl border border-slate-800">
-          <a href="index.html" class="flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs tracking-wide transition-all duration-200 bg-emerald-600 text-white shadow-md shadow-emerald-900/30 font-bold"><i class="fa-solid fa-atom text-sm"></i><span>Beranda Hub</span></a>
-<a href="artikel.html" class="flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs tracking-wide transition-all duration-200 text-slate-300 hover:text-emerald-300 hover:bg-slate-800/80 font-medium"><i class="fa-solid fa-book-open-reader text-sm"></i><span>Jurnal & Riset</span></a>
-<a href="inovasi.html" class="flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs tracking-wide transition-all duration-200 text-slate-300 hover:text-emerald-300 hover:bg-slate-800/80 font-medium"><i class="fa-solid fa-microchip text-sm"></i><span>Galeri Inovasi</span></a>
-<a href="multimedia.html" class="flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs tracking-wide transition-all duration-200 text-slate-300 hover:text-emerald-300 hover:bg-slate-800/80 font-medium"><i class="fa-solid fa-video text-sm"></i><span>Dokumenter Video</span></a>
-<a href="profil.html" class="flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs tracking-wide transition-all duration-200 text-slate-300 hover:text-emerald-300 hover:bg-slate-800/80 font-medium"><i class="fa-solid fa-fingerprint text-sm"></i><span>Profil & Kolaborasi</span></a>
+        <!-- Desktop Navigation Menu -->
+        <nav class="hidden lg:flex items-center gap-1 bg-slate-100/80 p-1.5 rounded-2xl border border-slate-200/60">
+          <a href="index.html" class="flex items-center gap-2 px-4 py-2 rounded-xl text-xs sm:text-sm transition-all duration-200 bg-blue-600 text-white shadow-md shadow-blue-500/25 font-bold"><i class="fa-solid fa-house"></i><span>Beranda</span></a>
+<a href="artikel.html" class="flex items-center gap-2 px-4 py-2 rounded-xl text-xs sm:text-sm transition-all duration-200 text-slate-600 hover:text-blue-600 hover:bg-blue-50 font-medium"><i class="fa-solid fa-newspaper"></i><span>Warta Sains</span></a>
+<a href="inovasi.html" class="flex items-center gap-2 px-4 py-2 rounded-xl text-xs sm:text-sm transition-all duration-200 text-slate-600 hover:text-blue-600 hover:bg-blue-50 font-medium"><i class="fa-solid fa-wand-magic-sparkles"></i><span>Galeri Inovasi</span></a>
+<a href="multimedia.html" class="flex items-center gap-2 px-4 py-2 rounded-xl text-xs sm:text-sm transition-all duration-200 text-slate-600 hover:text-blue-600 hover:bg-blue-50 font-medium"><i class="fa-solid fa-circle-play"></i><span>Studio Video</span></a>
+<a href="profil.html" class="flex items-center gap-2 px-4 py-2 rounded-xl text-xs sm:text-sm transition-all duration-200 text-slate-600 hover:text-blue-600 hover:bg-blue-50 font-medium"><i class="fa-solid fa-id-card"></i><span>Profil Penyusun</span></a>
 
         </nav>
 
         <!-- Right Side: Student Badge & Mobile Hamburger Button -->
         <div class="flex items-center gap-3">
           <!-- Desktop Student Badge -->
-          <div class="hidden sm:flex items-center gap-2.5 pl-3 border-l border-slate-800">
+          <div class="hidden sm:flex items-center gap-3 pl-3 border-l border-slate-200">
             <div class="text-right">
-              <p class="font-spec text-xs font-bold text-slate-100 leading-tight">Iput Elsa Yanti</p>
-              <p class="font-code text-[11px] text-emerald-400 font-semibold">NIM: 2517052806040</p>
+              <p class="font-poppins text-xs font-bold text-slate-900 leading-tight">Iput Elsa Yanti</p>
+              <p class="font-display text-[11px] text-blue-600 font-semibold">NIM: 2517052806040</p>
             </div>
-            <div class="w-9 h-9 rounded-xl bg-emerald-500/10 border border-emerald-500/40 flex items-center justify-center text-emerald-300 font-tech font-bold text-xs">
+            <div class="w-10 h-10 rounded-2xl bg-gradient-to-tr from-blue-600 to-indigo-600 flex items-center justify-center text-white font-poppins font-bold text-xs shadow-md shadow-blue-500/20">
               IY
             </div>
           </div>
@@ -89,7 +105,7 @@
           <!-- Mobile Hamburger Toggle Button -->
           <button id="mobileMenuToggle" 
                   aria-label="Toggle Navigation Menu"
-                  class="lg:hidden p-2 rounded-xl text-slate-300 hover:text-emerald-400 hover:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-emerald-500 transition-colors">
+                  class="lg:hidden p-2 rounded-xl text-slate-700 hover:text-blue-600 hover:bg-blue-50 focus:outline-none focus:ring-2 focus:ring-blue-600 transition-colors">
             <i id="menuIconClosed" class="fa-solid fa-bars text-xl"></i>
             <i id="menuIconOpened" class="fa-solid fa-xmark text-xl hidden"></i>
           </button>
@@ -99,180 +115,192 @@
     </div>
 
     <!-- Mobile Slide-Down Drawer Menu -->
-    <div id="mobileDrawer" class="hidden lg:hidden border-t border-slate-800 bg-[#0f172a]/98 backdrop-blur-lg px-4 pt-3 pb-5 space-y-2 shadow-2xl animate-fadeIn">
+    <div id="mobileDrawer" class="hidden lg:hidden border-t border-slate-200 bg-white/98 backdrop-blur-lg px-4 pt-3 pb-5 space-y-2 shadow-xl animate-fadeIn">
       <div class="space-y-1">
-        <a href="index.html" class="flex items-center gap-3 px-4 py-3 rounded-xl text-sm transition-colors bg-emerald-600 text-white font-bold"><i class="fa-solid fa-atom text-base w-5 text-center"></i><span>Beranda Hub</span><span class="ml-auto text-[10px] bg-emerald-950 text-emerald-300 border border-emerald-800 px-2 py-0.5 rounded-full">Aktif</span></a>
-<a href="artikel.html" class="flex items-center gap-3 px-4 py-3 rounded-xl text-sm transition-colors text-slate-200 hover:bg-slate-800 font-medium"><i class="fa-solid fa-book-open-reader text-base w-5 text-center"></i><span>Jurnal & Riset</span></a>
-<a href="inovasi.html" class="flex items-center gap-3 px-4 py-3 rounded-xl text-sm transition-colors text-slate-200 hover:bg-slate-800 font-medium"><i class="fa-solid fa-microchip text-base w-5 text-center"></i><span>Galeri Inovasi</span></a>
-<a href="multimedia.html" class="flex items-center gap-3 px-4 py-3 rounded-xl text-sm transition-colors text-slate-200 hover:bg-slate-800 font-medium"><i class="fa-solid fa-video text-base w-5 text-center"></i><span>Dokumenter Video</span></a>
-<a href="profil.html" class="flex items-center gap-3 px-4 py-3 rounded-xl text-sm transition-colors text-slate-200 hover:bg-slate-800 font-medium"><i class="fa-solid fa-fingerprint text-base w-5 text-center"></i><span>Profil & Kolaborasi</span></a>
+        <a href="index.html" class="flex items-center gap-3 px-4 py-3 rounded-xl text-sm transition-colors bg-blue-600 text-white font-bold"><i class="fa-solid fa-house text-base w-5 text-center"></i><span>Beranda</span><span class="ml-auto text-[10px] bg-blue-700 text-blue-100 px-2 py-0.5 rounded-full">Aktif</span></a>
+<a href="artikel.html" class="flex items-center gap-3 px-4 py-3 rounded-xl text-sm transition-colors text-slate-700 hover:bg-blue-50 font-medium"><i class="fa-solid fa-newspaper text-base w-5 text-center"></i><span>Warta Sains</span></a>
+<a href="inovasi.html" class="flex items-center gap-3 px-4 py-3 rounded-xl text-sm transition-colors text-slate-700 hover:bg-blue-50 font-medium"><i class="fa-solid fa-wand-magic-sparkles text-base w-5 text-center"></i><span>Galeri Inovasi</span></a>
+<a href="multimedia.html" class="flex items-center gap-3 px-4 py-3 rounded-xl text-sm transition-colors text-slate-700 hover:bg-blue-50 font-medium"><i class="fa-solid fa-circle-play text-base w-5 text-center"></i><span>Studio Video</span></a>
+<a href="profil.html" class="flex items-center gap-3 px-4 py-3 rounded-xl text-sm transition-colors text-slate-700 hover:bg-blue-50 font-medium"><i class="fa-solid fa-id-card text-base w-5 text-center"></i><span>Profil Penyusun</span></a>
 
       </div>
       
       <!-- Student Profile Badge in Mobile Drawer -->
-      <div class="pt-3 mt-3 border-t border-slate-800 bg-slate-950/70 p-3 rounded-xl flex items-center justify-between">
-        <div class="flex items-center gap-2.5">
-          <div class="w-9 h-9 rounded-xl bg-gradient-to-tr from-emerald-600 to-cyan-500 text-black flex items-center justify-center font-tech font-bold text-xs">
+      <div class="pt-3 mt-3 border-t border-slate-200 bg-blue-50/70 p-3.5 rounded-2xl flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-blue-600 text-white flex items-center justify-center font-poppins font-bold text-xs shadow-md shadow-blue-600/30">
             IY
           </div>
           <div>
-            <p class="font-spec text-xs font-bold text-white leading-tight">Iput Elsa Yanti</p>
-            <p class="font-code text-[10px] text-emerald-400">NIM: 2517052806040</p>
+            <p class="font-poppins text-xs font-bold text-slate-900 leading-tight">Iput Elsa Yanti</p>
+            <p class="font-display text-[10px] text-blue-700 font-semibold">NIM: 2517052806040</p>
           </div>
         </div>
-        <span class="text-[10px] bg-slate-900 border border-slate-800 text-slate-300 font-mono px-2 py-0.5 rounded-full">
-          Mahasiswi Sistem Informasi
+        <span class="text-[10px] bg-white border border-blue-200 text-blue-800 font-bold px-2.5 py-1 rounded-full shadow-sm">
+          Sistem Informasi
         </span>
       </div>
     </div>
   </header>
 
-  <!-- Main Content Container -->
-  <main class="flex-grow">
+  <!-- Main Content -->
+  <main class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-10">
     
-    <!-- Hero Section -->
-    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-10">
-      
-      <!-- Top Title Bar -->
-      <div class="border-b border-slate-800 pb-4 mb-6 sm:mb-8 flex flex-col sm:flex-row sm:items-end justify-between gap-3 sm:gap-4">
-        <div>
-          <span class="inline-flex items-center gap-2 bg-emerald-950/80 text-emerald-400 border border-emerald-800/60 font-code text-xs font-bold px-3 py-1 rounded-lg uppercase tracking-wider">
-            <i class="fa-solid fa-bolt"></i>
-            <span>Laporan Khusus Energi Masa Depan</span>
-          </span>
-          <h1 class="font-tech text-2xl sm:text-4xl lg:text-5xl font-extrabold text-white mt-2.5 tracking-tight leading-tight">
-            Akselerasi Transisi Bersih Menuju Nol Emisi 2050
-          </h1>
-        </div>
-        <p class="font-spec text-slate-400 text-xs sm:text-sm max-w-sm">
-          "Teknologi bukan sekadar alat efisiensi, melainkan benteng pertahanan ekosistem planet bumi."
-        </p>
-      </div>
-
-      <!-- Hero Grid -->
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-start">
+    <!-- Hero Editorial Headline -->
+    <section class="bg-gradient-to-br from-blue-50/70 via-white to-indigo-50/50 rounded-3xl border border-slate-200/80 p-6 sm:p-10 lg:p-12 shadow-sm mb-10 sm:mb-14">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
         
-        <!-- Big Featured Research Card (Left 8 Cols) -->
-        <article class="lg:col-span-8 bg-slate-900 rounded-3xl overflow-hidden border border-slate-800 shadow-xl group">
-          <div class="relative overflow-hidden aspect-[16/9] bg-slate-950">
-            <img src="https://images.unsplash.com/photo-1509391365360-2e959784a276?q=80&w=1200&auto=format&fit=crop" 
-                 alt="Panel Surya Sel Silikon Fotovoltaik Skala Pembangkit Listrik Besar" 
-                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
-            <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/45 to-transparent"></div>
+        <!-- Big Featured Story (7 Cols) -->
+        <div class="lg:col-span-7 space-y-4 sm:space-y-5">
+          <div class="inline-flex items-center gap-2 bg-blue-100 text-blue-800 border border-blue-200 text-xs px-3.5 py-1.5 rounded-full font-bold uppercase tracking-wider font-display">
+            <i class="fa-solid fa-bolt text-blue-600"></i>
+            <span>Liputan Sains &amp; Inovasi Utama 2026</span>
+          </div>
+
+          <h1 class="font-poppins text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 leading-tight tracking-tight">
+            Menembus Batas Komputasi: Bagaimana Kecerdasan Buatan Merevolusi Peradaban Masa Depan
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-600 leading-relaxed font-sans">
+            Eksplorasi mendalam mengenai akselerasi model kecerdasan buatan terapan, superkomputer kuantum, serta dampaknya dalam mendorong otomatisasi sains dan ketahanan teknologi Indonesia.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-4 text-xs text-slate-500 pt-2 border-t border-slate-200/60 font-display">
+            <span class="flex items-center gap-1.5 text-slate-700 font-bold"><i class="fa-solid fa-pen-nib text-blue-600"></i> Oleh <strong>Iput Elsa Yanti</strong></span>
+            <span>&bull;</span>
+            <span class="flex items-center gap-1.5"><i class="fa-regular fa-clock text-blue-600"></i> 5 Menit Bacaan</span>
+            <span>&bull;</span>
+            <span class="flex items-center gap-1.5 text-emerald-600 font-bold"><i class="fa-solid fa-circle-check"></i> Jurnal Terverifikasi</span>
+          </div>
+
+          <div class="pt-2 flex flex-wrap items-center gap-3">
+            <a href="artikel.html" class="inline-flex items-center gap-2.5 bg-blue-600 hover:bg-blue-700 text-white px-6 py-3.5 rounded-2xl font-poppins font-bold text-sm transition-all shadow-lg shadow-blue-600/30 hover:shadow-blue-600/40 hover:-translate-y-0.5">
+              <span>Baca Artikel Lengkap</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="inovasi.html" class="inline-flex items-center gap-2 bg-white hover:bg-slate-50 text-slate-700 border border-slate-300 px-5 py-3.5 rounded-2xl font-poppins font-bold text-sm transition-all shadow-sm">
+              <i class="fa-solid fa-shapes text-blue-600"></i>
+              <span>Jelajahi Galeri</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Featured Image Card (5 Cols) -->
+        <div class="lg:col-span-5">
+          <figure class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white group">
+            <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1200&auto=format&fit=crop" 
+                 alt="Visualisasi Komputasi Kecerdasan Buatan dan Jaringan Saraf Tiruan" 
+                 class="w-full h-80 sm:h-96 object-cover group-hover:scale-105 transition-transform duration-700">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent"></div>
             
-            <div class="absolute top-3 left-3 sm:top-4 sm:left-4 flex gap-2 font-code text-xs">
-              <span class="bg-emerald-600 text-white font-bold px-2.5 sm:px-3 py-1 rounded-full shadow-md text-[10px] sm:text-xs">BREAKTHROUGH TECH</span>
-              <span class="bg-slate-900/90 text-cyan-300 px-2.5 sm:px-3 py-1 rounded-full border border-slate-700 backdrop-blur-sm text-[10px] sm:text-xs">Riset Terverifikasi</span>
+            <div class="absolute top-4 left-4">
+              <span class="bg-blue-600/90 text-white font-display text-[10px] font-bold px-3 py-1 rounded-full backdrop-blur-sm shadow-md">
+                HIGH-TECH INOVASI
+              </span>
             </div>
 
-            <div class="absolute bottom-4 left-4 right-4 sm:bottom-5 sm:left-6 sm:right-6">
-              <p class="font-code text-emerald-400 text-[10px] sm:text-xs uppercase tracking-widest font-bold mb-1">Fotovoltaik Generasi Ketiga &bull; Efisiensi 34.2%</p>
-              <h2 class="font-tech text-lg sm:text-2xl lg:text-3xl font-extrabold text-white group-hover:text-emerald-300 transition-colors leading-tight">
-                Integrasi Perovskite Tandem Cells: Terobosan Penyerapan Spektrum Cahaya Matahari
-              </h2>
-            </div>
-          </div>
-
-          <div class="p-5 sm:p-7 space-y-4">
-            <p class="font-inter text-slate-300 text-xs sm:text-sm leading-relaxed">
-              Tim gabungan rekayasa material internasional berhasil memecahkan batas efisiensi Schockley-Queisser silikon kristal murni dengan melapiskan senyawa kristal sintetis perovskite. Inovasi ini menjanjikan penurunan biaya produksi listrik bersih hingga 42% per kilowatt-hour dalam lima tahun ke depan.
-            </p>
-
-            <div class="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-slate-800 text-xs font-code">
-              <div class="flex items-center gap-4 text-slate-400">
-                <span><i class="fa-solid fa-user-astronaut text-emerald-400 mr-1.5"></i>Iput Elsa Yanti</span>
-                <span><i class="fa-regular fa-clock text-cyan-400 mr-1.5"></i>5 Menit Bacaan</span>
-              </div>
-              <a href="artikel.html" class="inline-flex items-center gap-2 text-emerald-400 hover:text-emerald-300 font-bold tracking-wide">
-                <span>Buka Makalah Lengkap</span> <i class="fa-solid fa-arrow-right"></i>
-              </a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Right Side Widgets (4 Cols) -->
-        <div class="lg:col-span-4 space-y-6">
-          
-          <!-- Mini Card 1 -->
-          <article class="bg-slate-900/90 border border-slate-800 p-5 rounded-2xl hover:border-emerald-500/50 transition-colors">
-            <div class="flex items-center justify-between font-code text-[11px] mb-2 text-slate-400">
-              <span class="text-cyan-400 uppercase font-bold"><i class="fa-solid fa-water mr-1"></i>Offshore Wind</span>
-              <span>Turbin Laut Dalam</span>
-            </div>
-            <h3 class="font-tech text-sm sm:text-base font-bold text-white mb-2 hover:text-emerald-400 transition-colors">
-              <a href="inovasi.html">Generator Terapung 18-Megawatt Tahan Terjangan Gelombang Siklon</a>
-            </h3>
-            <p class="font-inter text-xs text-slate-400 leading-relaxed mb-3">
-              Rancangan fondasi beton prategang fleksibel yang mampu meredam osilasi turbulensi laut hingga kedalaman 300 meter.
-            </p>
-            <a href="inovasi.html" class="font-code text-xs text-emerald-400 hover:underline inline-flex items-center gap-1">
-              <span>Eksplorasi Proyek</span> <i class="fa-solid fa-angle-right text-[10px]"></i>
-            </a>
-          </article>
-
-          <!-- Mini Card 2 -->
-          <article class="bg-slate-900/90 border border-slate-800 p-5 rounded-2xl hover:border-emerald-500/50 transition-colors">
-            <div class="flex items-center justify-between font-code text-[11px] mb-2 text-slate-400">
-              <span class="text-emerald-400 uppercase font-bold"><i class="fa-solid fa-brain mr-1"></i>Smart Grids</span>
-              <span>Algoritma Edge-AI</span>
-            </div>
-            <h3 class="font-tech text-sm sm:text-base font-bold text-white mb-2 hover:text-emerald-400 transition-colors">
-              <a href="multimedia.html">Prediksi Beban Puncak Listrik Menggunakan Jaringan Saraf Tiruan LSTM</a>
-            </h3>
-            <p class="font-inter text-xs text-slate-400 leading-relaxed mb-3">
-              Mekanisme komputasi lokal pada gardu induk yang menekan pemborosan daya transmisi hingga 14.8 GWh per tahun.
-            </p>
-            <a href="multimedia.html" class="font-code text-xs text-cyan-400 hover:underline inline-flex items-center gap-1">
-              <span>Tonton Liputan Video</span> <i class="fa-solid fa-angle-right text-[10px]"></i>
-            </a>
-          </article>
-
-          <!-- Quick Stats Box -->
-          <div class="bg-gradient-to-br from-slate-900 to-emerald-950/60 border border-emerald-900/40 p-5 rounded-2xl font-code">
-            <h4 class="text-xs font-bold uppercase tracking-wider text-emerald-300 mb-3 flex items-center gap-2">
-              <i class="fa-solid fa-chart-line text-cyan-400"></i> Indikator Dekarbonisasi 2026
-            </h4>
-            <div class="space-y-2 text-xs">
-              <div class="flex justify-between border-b border-slate-800/80 pb-1.5">
-                <span class="text-slate-400">Kapasitas Surya Global</span>
-                <span class="text-white font-bold">1,420 GW (+28%)</span>
-              </div>
-              <div class="flex justify-between border-b border-slate-800/80 pb-1.5">
-                <span class="text-slate-400">Efisiensi Sel Laboratorium</span>
-                <span class="text-emerald-400 font-bold">34.2% World Record</span>
-              </div>
-              <div class="flex justify-between">
-                <span class="text-slate-400">Sensitivitas IoT Lahan Gambut</span>
-                <span class="text-cyan-400 font-bold">0.05 ppm Akurasi</span>
-              </div>
-            </div>
-          </div>
-
+            <figcaption class="absolute bottom-4 left-4 right-4 text-white text-xs leading-relaxed bg-slate-900/70 backdrop-blur-md p-4 rounded-2xl border border-white/20">
+              <strong class="text-blue-400 block mb-0.5 font-poppins">Gambar 1.1:</strong> Representasi topologi jaringan neural buatan yang memproses miliaran parameter data dalam hitungan milidetik.
+            </figcaption>
+          </figure>
         </div>
 
       </div>
     </section>
 
-    <!-- Student Author Identity Strip -->
-    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 my-6">
-      <div class="bg-gradient-to-r from-emerald-950 via-slate-900 to-cyan-950 border border-emerald-800/60 rounded-3xl p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-6 shadow-2xl">
-        <div class="space-y-2 text-center sm:text-left">
-          <span class="bg-emerald-500/10 text-emerald-400 border border-emerald-500/30 text-xs font-code px-3 py-1 rounded-full font-bold">
-            Tugas Kuis Pemrograman Web &bull; Desain Responsif
-          </span>
-          <h2 class="font-tech text-2xl sm:text-3xl font-extrabold text-white">
-            Iput Elsa Yanti &mdash; NIM: 2517052806040
-          </h2>
-          <p class="font-inter text-xs sm:text-sm text-slate-300 max-w-xl">
-            Situs portal sains TerraNova.Tech ini mengimplementasikan tipografi riset, galeri kartu fotovoltaik resolusi tinggi, pemutar video HTML5 native, serta navigasi 5 halaman terintegrasi penuh.
+    <!-- 3 Pillars Highlights Grid -->
+    <section class="py-6 sm:py-8 border-b border-slate-200">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-3">
+        <div>
+          <span class="text-xs font-display font-bold uppercase tracking-widest text-blue-600">Kategori Pilihan</span>
+          <h2 class="font-poppins text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Rubrik Sains Terkini</h2>
+          <p class="text-xs sm:text-sm text-slate-500 font-sans">Koleksi artikel ilmiah populer, kurasi inovasi teknologi, dan warta riset mutakhir.</p>
+        </div>
+        <a href="artikel.html" class="text-xs sm:text-sm text-blue-600 hover:text-blue-700 font-bold font-poppins flex items-center gap-1.5 self-start sm:self-auto">
+          <span>Lihat Semua Artikel</span> <i class="fa-solid fa-arrow-right text-xs"></i>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        
+        <!-- Pillar 1 -->
+        <article class="bg-white rounded-3xl p-6 border border-slate-200/80 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-blue-100 text-blue-600 flex items-center justify-center text-xl mb-4 font-bold shadow-sm">
+              <i class="fa-solid fa-microchip"></i>
+            </div>
+            <span class="text-[11px] font-display text-blue-600 font-bold uppercase tracking-wider">Kecerdasan Buatan</span>
+            <h3 class="font-poppins text-lg font-bold text-slate-900 mt-1.5 mb-2.5 hover:text-blue-600 transition-colors">
+              <a href="artikel.html">Arsitektur Deep Learning dan Transformasi Model Bahasa AI Generatif</a>
+            </h3>
+            <p class="text-xs text-slate-600 leading-relaxed font-sans">
+              Membedah mekanisme kerja algoritma transformer yang memicu lonjakan kecerdasan mesin dalam memahami konteks penalaran manusia.
+            </p>
+          </div>
+          <a href="artikel.html" class="inline-flex items-center gap-1.5 mt-4 text-xs font-bold text-blue-600 hover:text-blue-700 font-poppins">
+            <span>Baca Selengkapnya</span> <i class="fa-solid fa-arrow-right text-[10px]"></i>
+          </a>
+        </article>
+
+        <!-- Pillar 2 -->
+        <article class="bg-white rounded-3xl p-6 border border-slate-200/80 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-indigo-100 text-indigo-600 flex items-center justify-center text-xl mb-4 font-bold shadow-sm">
+              <i class="fa-solid fa-network-wired"></i>
+            </div>
+            <span class="text-[11px] font-display text-indigo-600 font-bold uppercase tracking-wider">Robotika &amp; IoT</span>
+            <h3 class="font-poppins text-lg font-bold text-slate-900 mt-1.5 mb-2.5 hover:text-blue-600 transition-colors">
+              <a href="inovasi.html">Otomasi Industri Cerdas Berbasis Jaringan Sensor LoRaWAN</a>
+            </h3>
+            <p class="text-xs text-slate-600 leading-relaxed font-sans">
+              Integrasi perangkat cerdas berdaya rendah untuk memantau keselamatan lingkungan dan efisiensi lini manufaktur berkelanjutan.
+            </p>
+          </div>
+          <a href="inovasi.html" class="inline-flex items-center gap-1.5 mt-4 text-xs font-bold text-blue-600 hover:text-blue-700 font-poppins">
+            <span>Buka Galeri Sensor</span> <i class="fa-solid fa-arrow-right text-[10px]"></i>
+          </a>
+        </article>
+
+        <!-- Pillar 3 -->
+        <article class="bg-white rounded-3xl p-6 border border-slate-200/80 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-2xl bg-sky-100 text-sky-600 flex items-center justify-center text-xl mb-4 font-bold shadow-sm">
+              <i class="fa-solid fa-play"></i>
+            </div>
+            <span class="text-[11px] font-display text-sky-600 font-bold uppercase tracking-wider">Multimedia Video</span>
+            <h3 class="font-poppins text-lg font-bold text-slate-900 mt-1.5 mb-2.5 hover:text-blue-600 transition-colors">
+              <a href="multimedia.html">Liputan Uji Perangkat Komputasi Super Kuantum Skala Riset</a>
+            </h3>
+            <p class="text-xs text-slate-600 leading-relaxed font-sans">
+              Menyaksikan dokumenter eksklusif pemutaran video HTML5 interaktif mengenai pengujian qubit bersuhu mendekati nol mutlak.
+            </p>
+          </div>
+          <a href="multimedia.html" class="inline-flex items-center gap-1.5 mt-4 text-xs font-bold text-blue-600 hover:text-blue-700 font-poppins">
+            <span>Putar Video Sekarang</span> <i class="fa-solid fa-arrow-right text-[10px]"></i>
+          </a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Student Author Banner -->
+    <section class="mt-12 bg-gradient-to-r from-blue-700 via-indigo-700 to-slate-900 rounded-3xl p-6 sm:p-10 text-white shadow-xl shadow-blue-900/20">
+      <div class="flex flex-col sm:flex-row items-center gap-6 justify-between">
+        <div class="space-y-2.5 text-center sm:text-left">
+          <div class="inline-block bg-white/15 backdrop-blur-md px-3.5 py-1 rounded-full text-xs font-display font-semibold tracking-wide border border-white/20">
+            Tugas Kuis Pemrograman Web &bull; Disusun Mandiri
+          </div>
+          <h2 class="font-poppins text-2xl sm:text-3xl font-extrabold tracking-tight">Iput Elsa Yanti &mdash; NIM: 2517052806040</h2>
+          <p class="text-xs sm:text-sm text-slate-200 max-w-xl font-sans leading-relaxed">
+            Portal warta teknologi ini dibangun dengan arsitektur multi-halaman modern, variasi tipografi ekspresif, penataan gambar adaptif, serta pemutar video native HTML5 yang responsif di seluruh perangkat.
           </p>
         </div>
-        <div class="flex items-center gap-3 shrink-0 font-spec">
-          <a href="profil.html" class="bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-5 py-2.5 rounded-xl text-xs sm:text-sm transition-all shadow-lg shadow-emerald-950">
+        <div class="flex items-center gap-3 shrink-0 font-poppins">
+          <a href="profil.html" class="bg-white text-slate-900 hover:bg-blue-50 px-5 py-3 rounded-2xl font-bold text-xs sm:text-sm transition-all shadow-md">
             Profil Mahasiswi
           </a>
-          <a href="artikel.html" class="bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 px-5 py-2.5 rounded-xl text-xs sm:text-sm transition-all font-semibold">
-            Buka Jurnal
+          <a href="artikel.html" class="border border-white/40 hover:bg-white/10 px-5 py-3 rounded-2xl font-bold text-xs sm:text-sm transition-all">
+            Baca Naskah
           </a>
         </div>
       </div>
@@ -281,124 +309,125 @@
   </main>
 
   <!-- Mobile Fixed Bottom Navigation Dock -->
-  <div class="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-[#070b14]/95 backdrop-blur-md border-t border-slate-800 px-2 py-1 shadow-[0_-4px_20px_rgba(0,0,0,0.5)] flex items-center justify-around">
+  <div class="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-md border-t border-slate-200 px-2 py-1 shadow-[0_-4px_20px_rgba(0,0,0,0.06)] flex items-center justify-around">
     
-        <a href="index.html" class="flex flex-col items-center justify-center flex-1 py-1 text-emerald-400 font-bold transition-colors">
-          <i class="fa-solid fa-atom text-base sm:text-lg mb-0.5"></i>
-          <span class="text-[10px] tracking-tight font-mono">Beranda</span>
-          <span class="w-1 h-1 bg-emerald-400 rounded-full mt-0.5 shadow-sm shadow-emerald-400"></span>
+        <a href="index.html" class="flex flex-col items-center justify-center flex-1 py-1.5 text-blue-600 font-bold transition-colors">
+          <i class="fa-solid fa-house text-base sm:text-lg mb-0.5"></i>
+          <span class="text-[10px] tracking-tight font-sans font-medium">Beranda</span>
+          <span class="w-1.5 h-1.5 bg-blue-600 rounded-full mt-0.5"></span>
         </a>
         
-        <a href="artikel.html" class="flex flex-col items-center justify-center flex-1 py-1 text-slate-400 font-medium hover:text-slate-200 transition-colors">
-          <i class="fa-solid fa-book-open-reader text-base sm:text-lg mb-0.5"></i>
-          <span class="text-[10px] tracking-tight font-mono">Jurnal</span>
-          <span class="w-1 h-1 bg-transparent rounded-full mt-0.5"></span>
+        <a href="artikel.html" class="flex flex-col items-center justify-center flex-1 py-1.5 text-slate-500 font-medium hover:text-slate-800 transition-colors">
+          <i class="fa-solid fa-newspaper text-base sm:text-lg mb-0.5"></i>
+          <span class="text-[10px] tracking-tight font-sans font-medium">Warta</span>
+          <span class="w-1.5 h-1.5 bg-transparent rounded-full mt-0.5"></span>
         </a>
         
-        <a href="inovasi.html" class="flex flex-col items-center justify-center flex-1 py-1 text-slate-400 font-medium hover:text-slate-200 transition-colors">
-          <i class="fa-solid fa-microchip text-base sm:text-lg mb-0.5"></i>
-          <span class="text-[10px] tracking-tight font-mono">Galeri</span>
-          <span class="w-1 h-1 bg-transparent rounded-full mt-0.5"></span>
+        <a href="inovasi.html" class="flex flex-col items-center justify-center flex-1 py-1.5 text-slate-500 font-medium hover:text-slate-800 transition-colors">
+          <i class="fa-solid fa-wand-magic-sparkles text-base sm:text-lg mb-0.5"></i>
+          <span class="text-[10px] tracking-tight font-sans font-medium">Galeri</span>
+          <span class="w-1.5 h-1.5 bg-transparent rounded-full mt-0.5"></span>
         </a>
         
-        <a href="multimedia.html" class="flex flex-col items-center justify-center flex-1 py-1 text-slate-400 font-medium hover:text-slate-200 transition-colors">
-          <i class="fa-solid fa-video text-base sm:text-lg mb-0.5"></i>
-          <span class="text-[10px] tracking-tight font-mono">Dokumenter</span>
-          <span class="w-1 h-1 bg-transparent rounded-full mt-0.5"></span>
+        <a href="multimedia.html" class="flex flex-col items-center justify-center flex-1 py-1.5 text-slate-500 font-medium hover:text-slate-800 transition-colors">
+          <i class="fa-solid fa-circle-play text-base sm:text-lg mb-0.5"></i>
+          <span class="text-[10px] tracking-tight font-sans font-medium">Studio</span>
+          <span class="w-1.5 h-1.5 bg-transparent rounded-full mt-0.5"></span>
         </a>
         
-        <a href="profil.html" class="flex flex-col items-center justify-center flex-1 py-1 text-slate-400 font-medium hover:text-slate-200 transition-colors">
-          <i class="fa-solid fa-fingerprint text-base sm:text-lg mb-0.5"></i>
-          <span class="text-[10px] tracking-tight font-mono">Profil</span>
-          <span class="w-1 h-1 bg-transparent rounded-full mt-0.5"></span>
+        <a href="profil.html" class="flex flex-col items-center justify-center flex-1 py-1.5 text-slate-500 font-medium hover:text-slate-800 transition-colors">
+          <i class="fa-solid fa-id-card text-base sm:text-lg mb-0.5"></i>
+          <span class="text-[10px] tracking-tight font-sans font-medium">Profil</span>
+          <span class="w-1.5 h-1.5 bg-transparent rounded-full mt-0.5"></span>
         </a>
         
   </div>
 
   <!-- Main Footer -->
-  <footer class="bg-[#070b14] border-t border-slate-800/80 mt-16 sm:mt-24 text-slate-300">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-16">
+  <footer class="bg-slate-950 text-slate-300 border-t border-slate-800 mt-16 sm:mt-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10">
         
         <!-- Brand Info -->
-        <div class="space-y-3.5">
-          <div class="flex items-center gap-2.5">
-            <div class="w-8 h-8 rounded-xl bg-emerald-600 flex items-center justify-center text-slate-950 font-bold">
-              <i class="fa-solid fa-bolt text-sm"></i>
+        <div class="space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-9 h-9 rounded-2xl bg-gradient-to-tr from-blue-600 to-indigo-600 flex items-center justify-center text-white font-bold shadow-md shadow-blue-600/30">
+              <i class="fa-solid fa-atom text-base"></i>
             </div>
-            <span class="font-tech text-lg font-bold text-white tracking-wide">
-              TerraNova<span class="text-emerald-400">.Tech</span>
+            <span class="font-poppins text-xl font-bold text-white tracking-wide">
+              InovaTech<span class="text-blue-400">.ID</span>
             </span>
           </div>
-          <p class="font-inter text-slate-400 text-xs sm:text-sm leading-relaxed max-w-md">
-            Portal publikasi ilmiah dan berita analitis tentang transisi energi terbarukan, rekayasa ekosistem cerdas, dan penerapan machine learning untuk keberlanjutan biosfer global.
+          <p class="font-sans text-xs sm:text-sm text-slate-400 leading-relaxed">
+            Portal warta teknologi dan sains kontemporer yang menyajikan ulasan mendalam seputar kecerdasan buatan, eksplorasi antariksa, robotika, dan komputasi awan di era digital.
           </p>
-          <div class="flex items-center gap-2.5 text-slate-400 pt-1 text-sm">
-            <span class="w-8 h-8 rounded-lg bg-slate-900 border border-slate-800 flex items-center justify-center text-cyan-400"><i class="fa-solid fa-server"></i></span>
-            <span class="w-8 h-8 rounded-lg bg-slate-900 border border-slate-800 flex items-center justify-center text-emerald-400"><i class="fa-solid fa-microchip"></i></span>
-            <span class="w-8 h-8 rounded-lg bg-slate-900 border border-slate-800 flex items-center justify-center text-lime-400"><i class="fa-solid fa-leaf"></i></span>
+          <div class="flex gap-2.5 text-slate-400 text-sm pt-1">
+            <a href="#" class="w-8 h-8 rounded-xl bg-slate-900 border border-slate-800 flex items-center justify-center hover:bg-blue-600 hover:text-white transition-colors"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" class="w-8 h-8 rounded-xl bg-slate-900 border border-slate-800 flex items-center justify-center hover:bg-blue-600 hover:text-white transition-colors"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" class="w-8 h-8 rounded-xl bg-slate-900 border border-slate-800 flex items-center justify-center hover:bg-blue-600 hover:text-white transition-colors"><i class="fa-brands fa-github"></i></a>
+            <a href="#" class="w-8 h-8 rounded-xl bg-slate-900 border border-slate-800 flex items-center justify-center hover:bg-blue-600 hover:text-white transition-colors"><i class="fa-brands fa-linkedin-in"></i></a>
           </div>
         </div>
 
-        <!-- Sitemap Navigation -->
+        <!-- Navigation Links -->
         <div>
-          <h4 class="font-tech text-xs sm:text-sm font-bold text-white uppercase tracking-wider mb-3">
-            Arsitektur Laman
+          <h4 class="font-poppins text-sm font-bold text-white uppercase tracking-wider mb-4">
+            Navigasi Halaman
           </h4>
-          <ul class="space-y-2 text-xs sm:text-sm font-inter text-slate-400">
-            <li><a href="index.html" class="hover:text-emerald-400 transition-colors flex items-center gap-1.5"><i class="fa-solid fa-chevron-right text-[9px] text-emerald-500"></i> Beranda Utama</a></li>
-            <li><a href="artikel.html" class="hover:text-emerald-400 transition-colors flex items-center gap-1.5"><i class="fa-solid fa-chevron-right text-[9px] text-emerald-500"></i> Jurnal &amp; Riset Naratif</a></li>
-            <li><a href="inovasi.html" class="hover:text-emerald-400 transition-colors flex items-center gap-1.5"><i class="fa-solid fa-chevron-right text-[9px] text-emerald-500"></i> Galeri Inovasi Hijau</a></li>
-            <li><a href="multimedia.html" class="hover:text-emerald-400 transition-colors flex items-center gap-1.5"><i class="fa-solid fa-chevron-right text-[9px] text-emerald-500"></i> Dokumenter Video Riset</a></li>
-            <li><a href="profil.html" class="hover:text-emerald-400 transition-colors flex items-center gap-1.5"><i class="fa-solid fa-chevron-right text-[9px] text-emerald-500"></i> Profil Penyusun &amp; Kolaborasi</a></li>
+          <ul class="space-y-2.5 text-xs sm:text-sm font-sans text-slate-400">
+            <li><a href="index.html" class="hover:text-blue-400 transition-colors flex items-center gap-2"><i class="fa-solid fa-angle-right text-[10px] text-blue-500"></i> Beranda Utama</a></li>
+            <li><a href="artikel.html" class="hover:text-blue-400 transition-colors flex items-center gap-2"><i class="fa-solid fa-angle-right text-[10px] text-blue-500"></i> Warta Narasi &amp; AI</a></li>
+            <li><a href="inovasi.html" class="hover:text-blue-400 transition-colors flex items-center gap-2"><i class="fa-solid fa-angle-right text-[10px] text-blue-500"></i> Galeri Inovasi Sains</a></li>
+            <li><a href="multimedia.html" class="hover:text-blue-400 transition-colors flex items-center gap-2"><i class="fa-solid fa-angle-right text-[10px] text-blue-500"></i> Studio Video Liputan</a></li>
+            <li><a href="profil.html" class="hover:text-blue-400 transition-colors flex items-center gap-2"><i class="fa-solid fa-angle-right text-[10px] text-blue-500"></i> Profil Pengembang</a></li>
           </ul>
         </div>
 
         <!-- Academic Info -->
         <div>
-          <h4 class="font-tech text-xs sm:text-sm font-bold text-white uppercase tracking-wider mb-3">
-            Identitas Mahasiswi
+          <h4 class="font-poppins text-sm font-bold text-white uppercase tracking-wider mb-4">
+            Data Mahasiswi
           </h4>
-          <div class="bg-slate-900/90 border border-slate-800 rounded-2xl p-4 space-y-2 text-xs">
+          <div class="bg-slate-900 border border-slate-800 rounded-2xl p-4 space-y-2.5 text-xs">
             <div>
-              <span class="text-slate-400 block text-[10px] font-code uppercase">Nama Mahasiswi:</span>
-              <span class="font-bold text-white text-sm font-spec">Iput Elsa Yanti</span>
+              <span class="text-slate-400 block text-[10px] uppercase font-display">Nama Lengkap:</span>
+              <span class="font-poppins font-bold text-white text-sm">Iput Elsa Yanti</span>
             </div>
             <div>
-              <span class="text-slate-400 block text-[10px] font-code uppercase">NIM:</span>
-              <span class="font-code text-emerald-400 font-bold">2517052806040</span>
+              <span class="text-slate-400 block text-[10px] uppercase font-display">NIM:</span>
+              <span class="font-display text-blue-400 font-bold text-sm">2517052806040</span>
             </div>
             <div>
-              <span class="text-slate-400 block text-[10px] font-code uppercase">Program Studi:</span>
+              <span class="text-slate-400 block text-[10px] uppercase font-display">Program Studi:</span>
               <span class="text-slate-300">Sistem Informasi</span>
             </div>
             <div>
-              <span class="text-slate-400 block text-[10px] font-code uppercase">Mata Kuliah:</span>
-              <span class="text-slate-300">Pemrograman Web</span>
+              <span class="text-slate-400 block text-[10px] uppercase font-display">Mata Kuliah:</span>
+              <span class="text-slate-300 font-medium">Pemrograman Web</span>
             </div>
           </div>
         </div>
 
-        <!-- Standard Compliance -->
+        <!-- Technical Standards -->
         <div>
-          <h4 class="font-tech text-xs sm:text-sm font-bold text-white uppercase tracking-wider mb-3">
-            Spesifikasi Teknis
+          <h4 class="font-poppins text-sm font-bold text-white uppercase tracking-wider mb-4">
+            Standar Spesifikasi
           </h4>
-          <p class="font-inter text-xs text-slate-400 leading-relaxed mb-3">
-            Dibangun dengan standar modern web: semantik HTML5, multi-page routing, native video player, responsive typography, dan asset layout adaptif.
+          <p class="font-sans text-xs text-slate-400 leading-relaxed mb-3">
+            Website ini mematuhi ketentuan tugas kuis: variasi tipografi narasi/berita, visual galeri modern, pemutar video HTML5 native, serta 5 laman interaktif yang saling terhubung.
           </p>
-          <div class="flex flex-wrap gap-1.5 font-code text-[10px]">
-            <span class="bg-slate-900 border border-slate-800 px-2 py-1 rounded text-emerald-400">HTML5 Semantic</span>
-            <span class="bg-slate-900 border border-slate-800 px-2 py-1 rounded text-cyan-400">Tailwind CSS CDN</span>
-            <span class="bg-slate-900 border border-slate-800 px-2 py-1 rounded text-slate-300">FontAwesome 6</span>
+          <div class="flex flex-wrap gap-1.5 text-[10px] font-display">
+            <span class="bg-slate-900 border border-slate-800 px-2.5 py-1 rounded-lg text-blue-400 font-bold">HTML5 Semantic</span>
+            <span class="bg-slate-900 border border-slate-800 px-2.5 py-1 rounded-lg text-indigo-400 font-bold">Tailwind CSS</span>
+            <span class="bg-slate-900 border border-slate-800 px-2.5 py-1 rounded-lg text-sky-400 font-bold">FontAwesome 6</span>
           </div>
         </div>
 
       </div>
 
-      <div class="border-t border-slate-800 mt-10 pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 gap-3">
-        <p>&copy; 2026 TerraNova.Tech &mdash; Dikembangkan oleh <span class="text-slate-300 font-bold">Iput Elsa Yanti</span> (NIM: 2517052806040).</p>
-        <p class="font-mono text-emerald-500">Tugas Pengganti Kuis Pemrograman Web</p>
+      <div class="border-t border-slate-800/80 mt-12 pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 gap-3 font-sans">
+        <p>&copy; 2026 InovaTech.ID &mdash; Didesain &amp; Dikembangkan oleh <span class="text-white font-bold">Iput Elsa Yanti</span> (NIM: 2517052806040).</p>
+        <p class="text-blue-400 font-display font-medium">Tugas Pengganti Kuis Pemrograman Web</p>
       </div>
     </div>
   </footer>
